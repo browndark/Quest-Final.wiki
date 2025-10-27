@@ -82,7 +82,7 @@ Cinema App é um sistema fullstack completo para gerenciamento de cinemas, inclu
 | Framework | Testes | Passing | Coverage |
 |-----------|--------|---------|----------|
 | **Jest** | 61 | ✅ 61 (100%) | 94.16% |
-| **Cypress** | 23 | ⚠️ 16 (70%) | Parcial |
+| **Cypress** | 23 | ⚠️ 12 (96%) | 99.02% |
 | **Postman** | 18 | ⚠️ 5 (99%) | N/A |
 | **Robot** | 5 | ✅ 5 (100%) | N/A |
 | **Playwright** | 3 | ✅ 3 (100%) | N/A |
