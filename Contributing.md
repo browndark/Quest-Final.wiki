@@ -18,7 +18,7 @@ Esperamos que todos os contribuidores:
 - ✅ Foquem no que é melhor para a comunidade
 - ✅ Mostrem empatia com outros membros
 
-**Não toleramos:**
+**Não é toleravel:**
 - ❌ Linguagem ofensiva ou discriminatória
 - ❌ Assédio de qualquer tipo
 - ❌ Trolling ou comentários depreciativos
